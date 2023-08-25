@@ -1,6 +1,6 @@
 **Conect & Learn** tem foco na excelência educacional, a plataforma foi cuidadosamente desenvolvida para atender às necessidades de estudantes e educadores, oferecendo uma experiência de aprendizado envolvente, interativa e abrangente.
 
-# DOMÍNIO
+# Domínio
 
   **Área de Negócio:** Educação à distância.
  
@@ -8,7 +8,7 @@
 
   **Público Alvo:** Estudantes e educadores.
 
-# EQUIPE
+# Equipe
 
 - Antonio Pereira Torres Neto         **498839**
 
