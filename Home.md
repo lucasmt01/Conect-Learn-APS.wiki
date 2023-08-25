@@ -1,2 +1,2 @@
-**Sistema de Controle de Estoque**
+**Plataforma de ensino onlibne**
 
