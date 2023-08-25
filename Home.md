@@ -1,3 +1,5 @@
+**Conect Learn** tem foco na excelência educacional, a plataforma foi cuidadosamente desenvolvida para atender às necessidades de estudantes e educadores, oferecendo uma experiência de aprendizado envolvente, interativa e abrangente.
+
 # DOMÍNIO
 
   **Área de Negócio:** Educação à distância.
