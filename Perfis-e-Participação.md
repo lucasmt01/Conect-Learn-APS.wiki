@@ -1,6 +1,6 @@
 # Equipe:
 
-## Antonio Pereira Torres Neto:
+## Antonio Pereira Torres Neto
 **Desenvolvedor Front-end**
 
 - Responsável por criar a interface de usuário (UI) da plataforma Conect & Learn, garantindo uma experiência envolvente e amigável.
@@ -8,7 +8,7 @@
 - Utiliza tecnologias como HTML, CSS e JavaScript para construir as páginas da plataforma.
 
 
-## Eric de Araújo Alburquerque:
+## Eric de Araújo Alburquerque
 **Desenvolvedor Back-end**
 
 - Encarregado de construir a estrutura do back-end da plataforma Conect & Learn, gerenciando a lógica de negócios e integração de bancos de dados.
@@ -16,7 +16,7 @@
 - Utiliza linguagens como Python, Java e Node.js para desenvolvimento.
 
 
-## Francisco Lucas Farias da Silva:
+## Francisco Lucas Farias da Silva
 **Especialista em Experiência do Usuário (UX)**
 
 - Responsável por projetar a experiência de aprendizado do usuário na plataforma Conect & Learn, focando na usabilidade e interatividade.
@@ -24,7 +24,7 @@
 - Busca criar interfaces intuitivas e atraentes.
 
 
-## Lucas Eduardo Mota:
+## Lucas Eduardo Mota
 **Desenvolvedor Full Stack**
 
 - Atua como desenvolvedor full stack, trabalhando tanto no front-end quanto no back-end da plataforma.
@@ -32,7 +32,7 @@
 - Explora oportunidades de incorporar recursos avançados, como personalização e recomendação, utilizando suas habilidades em aprendizado de máquina.
 
 
-## Maria Clara Pereira de Sousa:
+## Maria Clara Pereira de Sousa
 **Estrategista de Aprendizado e Interação**
 
 - Designer instrucional experiente por trás do conteúdo educacional da plataforma Conect & Learn.
