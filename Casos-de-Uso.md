@@ -16,7 +16,7 @@
   - Aluno busca manualmente por cursos de interesse.
 
 
-# 2. Caso de Uso - Educação Personalizada para Educadores:
+# 2. Educação Personalizada para Educadores:
 - **Pré-Requisito:** Ser um educador registrado na plataforma Conect & Learn.
 - **Ator Principal:** Educador
 - **Interessados:**
@@ -36,7 +36,7 @@
   - Educador busca suporte ou orientação para criar o curso de forma eficaz.
 
 
-# 3. Caso de Uso - Fornecer Educação Corporativa Personalizada:
+# 3. Fornecer Educação Corporativa Personalizada:
 - **Pré-Requisito:** Empresa parceira registrada na plataforma Conect & Learn.
 - **Ator Principal:** Administrador da Empresa
 - **Interessados:**
@@ -54,7 +54,7 @@
   - Administrador busca cursos de treinamento específicos.
 
 
-# 4. Caso de Uso - Ensino à Distância para Instituições Educacionais:
+# 4. Ensino à Distância para Instituições Educacionais:
 - **Pré-Requisito:** Instituição de ensino registrada na plataforma Conect & Learn.
 - **Ator Principal:** Administrador da Instituição
 - **Interessados:**
