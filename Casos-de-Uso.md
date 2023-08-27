@@ -1,4 +1,4 @@
-# 1. Caso de Uso - Acessar Recursos Educacionais Personalizados:
+# 1. Acessar Recursos Educacionais Personalizados:
 - **Pré-Requisito:** Ter uma conta registrada na plataforma Conect & Learn.
 - **Ator Principal:** Aluno
 - **Interessados:**
