@@ -1,1 +1,1 @@
-![Descrição da Imagem](https://imgur.com/gallery/J5Zzvsl)
+![Descrição da Imagem](https://i.imgur.com/Iug4DEB.png)
