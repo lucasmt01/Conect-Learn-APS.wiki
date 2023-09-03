@@ -1,4 +1,5 @@
-# 1. Acessar Recursos Educacionais Personalizados:
+# Casos de Uso Completos
+## Acessar Recursos Educacionais Personalizados:
 - **Pré-Requisito:** Ter uma conta registrada na plataforma Conect & Learn.
 - **Ator Principal:** Aluno
 - **Interessados:**
@@ -16,7 +17,7 @@
   - Aluno busca manualmente por cursos de interesse.
 
 
-# 2. Educação Personalizada para Educadores:
+# Educação Personalizada para Educadores:
 - **Pré-Requisito:** Ser um educador registrado na plataforma Conect & Learn.
 - **Ator Principal:** Educador
 - **Interessados:**
@@ -36,7 +37,7 @@
   - Educador busca suporte ou orientação para criar o curso de forma eficaz.
 
 
-# 3. Fornecer Educação Corporativa Personalizada:
+# Fornecer Educação Corporativa Personalizada:
 - **Pré-Requisito:** Empresa parceira registrada na plataforma Conect & Learn.
 - **Ator Principal:** Administrador da Empresa
 - **Interessados:**
@@ -54,7 +55,7 @@
   - Administrador busca cursos de treinamento específicos.
 
 
-# 4. Ensino à Distância para Instituições Educacionais:
+# Ensino à Distância para Instituições Educacionais:
 - **Pré-Requisito:** Instituição de ensino registrada na plataforma Conect & Learn.
 - **Ator Principal:** Administrador da Instituição
 - **Interessados:**
@@ -71,3 +72,32 @@
 - **Fluxo Alternativo:**
   - Administrador não encontra cursos preexistentes relevantes para os programas de ensino da instituição.
   - Administrador busca suporte para identificar cursos adequados.
+
+# Casos de uso resumido
+## Comprar cursos ao vivo
+* Selecionar curso
+* Preço é determinado
+* Selecionar forma de pagamento
+* Pagamento efetuado
+* Aluno matriculado
+* Acesso ao horário das aulas e link para a plataforma de ensino a distância
+
+## Comprar cursos não ao vivo
+* Selecionar curso
+* Preço é determinado
+* Selecionar forma de pagamento
+* Pagamento efetuado 
+* Acesso ao conteúdo completo
+
+## Novo curso ao vivo
+* Professor cria turma
+* Espera de matriculas
+* Data inicial das aulas
+* Data final das aulas
+* Complemento do curso com certificação
+
+## Novo curso não ao vivo
+* Professor cria vídeos
+* Manda vídeos para a plataforma
+* Conteúdo é aceito ou negado
+* Curso exposto ou não exposto
