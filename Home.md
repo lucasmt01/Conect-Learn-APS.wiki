@@ -4,7 +4,7 @@
 
   **Área de Negócio:** Educação à distância.
  
-  **Problema:** Criar uma plataforma para fornecer aulas, materiais de estudos, quizzes, interações entre alunos e professores.
+  **Problema:** Criar uma plataforma para fornecer aulas, materiais de estudos, interações entre alunos e professores.
 
   **Público Alvo:** Estudantes e educadores.
 
