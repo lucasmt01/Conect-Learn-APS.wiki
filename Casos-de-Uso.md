@@ -7,7 +7,7 @@
   - Administrador da Plataforma (Agente Interessado) deseja garantir que a plataforma forneça uma variedade de cursos e recursos educacionais para atender às necessidades dos alunos e promover o sucesso na aprendizagem.
 - **Pré-Condições:**
   - Ter uma conta registrada na plataforma Conect & Learn.
-- **Garantia de sucesso:** O aluno acessa recursos alinhados com suas preferências e objetivos educacionais.
+- **Garantia de sucesso:** O aluno encontrar recursos alinhados com suas preferências e objetivos educacionais.
 - **Cenário de Sucesso Principal::**
 
   - Aluno faz login na plataforma.
