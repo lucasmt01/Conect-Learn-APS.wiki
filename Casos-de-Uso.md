@@ -8,7 +8,7 @@
 - **Pré-Condições:**
   - Ter uma conta registrada na plataforma Conect & Learn.
 - **Garantia de sucesso:** O aluno encontrar recursos alinhados com suas preferências e objetivos educacionais.
-- **Cenário de Sucesso Principal::**
+- **Cenário de Sucesso Principal:**
 
   - Aluno faz login na plataforma.
   - Aluno navega pelas opções de cursos disponíveis.
@@ -28,7 +28,7 @@
 - **Pré-Condições:**
   - Ser um educador registrado na plataforma Conect & Learn.
 - **Garantia de sucesso:** O educador contribui com cursos de alta qualidade que são analisados e, se aprovados, disponibilizados na plataforma.
-- **Cenário de Sucesso Principal::**
+- **Cenário de Sucesso Principal:**
 
   - Educador faz login na plataforma.
   - Educador explora a opção de contribuir com cursos.
@@ -50,7 +50,7 @@
 - **Pré-Condições:**
  - Ser um educador registrado na plataforma Conect & Learn.
 - **Garantia de sucesso:** A empresa oferece treinamento personalizado para melhorar as habilidades de sua equipe.
-- **Cenário de Sucesso Principal::**
+- **Cenário de Sucesso Principal:**
 
   - Administrador da empresa faz login na plataforma.
   - Administrador explora opções de treinamento disponíveis.
@@ -71,7 +71,7 @@
 - **Pré-Condições:**
  - Instituição de ensino registrada na plataforma Conect & Learn.
 - **Garantia de sucesso:** A instituição disponibiliza cursos à distância para seus alunos, usando os cursos preexistentes na plataforma aumentando a qualidade dos conhecimentos de seus alunos.
-- **Cenário de Sucesso Principal::**
+- **Cenário de Sucesso Principal:**
 
   - Administrador da instituição acessa a plataforma.
   - Administrador explora a opção de ensino à distância.
