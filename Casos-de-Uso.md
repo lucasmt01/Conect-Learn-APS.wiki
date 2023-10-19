@@ -1,11 +1,12 @@
 # Casos de Uso Completos
 ## Acessar Recursos Educacionais Personalizados:
-- **Pré-Requisito:** Ter uma conta registrada na plataforma Conect & Learn.
 - **Ator Principal:** Aluno
 - **Interessados:**
   - Aluno deseja acessar cursos e materiais educacionais que correspondam às suas necessidades de aprendizado.
+- **Pré-Condições:**
+  - Ter uma conta registrada na plataforma Conect & Learn.
 - **Garantia de sucesso:** O aluno acessa recursos alinhados com suas preferências e objetivos educacionais.
-- **Fluxo Principal:**
+- **Cenário de Sucesso Principal::**
 
   - Aluno faz login na plataforma.
   - Aluno navega pelas opções de cursos disponíveis.
@@ -18,12 +19,13 @@
 
 
 # Educação Personalizada para Educadores:
-- **Pré-Requisito:** Ser um educador registrado na plataforma Conect & Learn.
 - **Ator Principal:** Educador
 - **Interessados:**
   - Educador deseja contribuir com seu conhecimento, oferecendo cursos criados por ele mesmo para outros educadores e alunos.
+- **Pré-Condições:**
+  - Ser um educador registrado na plataforma Conect & Learn.
 - **Garantia de sucesso:** O educador contribui com cursos de alta qualidade que são analisados e, se aprovados, disponibilizados na plataforma.
-- **Fluxo Principal:**
+- **Cenário de Sucesso Principal::**
 
   - Educador faz login na plataforma.
   - Educador explora a opção de contribuir com cursos.
@@ -38,12 +40,13 @@
 
 
 # Fornecer Educação Corporativa Personalizada:
-- **Pré-Requisito:** Empresa parceira registrada na plataforma Conect & Learn.
 - **Ator Principal:** Administrador da Empresa
 - **Interessados:**
   - Empresa busca treinamento eficaz para seus funcionários, adaptado às necessidades da organização.
+- **Pré-Condições:**
+ - Ser um educador registrado na plataforma Conect & Learn.
 - **Garantia de sucesso:** A empresa oferece treinamento personalizado para melhorar as habilidades de sua equipe.
-- **Fluxo Principal:**
+- **Cenário de Sucesso Principal::**
 
   - Administrador da empresa faz login na plataforma.
   - Administrador explora opções de treinamento disponíveis.
@@ -56,12 +59,13 @@
 
 
 # Ensino à Distância para Instituições Educacionais:
-- **Pré-Requisito:** Instituição de ensino registrada na plataforma Conect & Learn.
 - **Ator Principal:** Administrador da Instituição
 - **Interessados:**
   - Instituição deseja ampliar suas ofertas de cursos, utilizando cursos já existente na plataforma aumentando assim a variedade dos conhecimentos de seus alunos.
+- **Pré-Condições:**
+ - Instituição de ensino registrada na plataforma Conect & Learn.
 - **Garantia de sucesso:** A instituição disponibiliza cursos à distância para seus alunos, usando os cursos preexistentes na plataforma aumentando a qualidade dos conhecimentos de seus alunos.
-- **Fluxo Principal:**
+- **Cenário de Sucesso Principal::**
 
   - Administrador da instituição acessa a plataforma.
   - Administrador explora a opção de ensino à distância.
