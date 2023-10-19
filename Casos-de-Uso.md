@@ -1,5 +1,5 @@
 # Casos de Uso Completos
-## Acessar Recursos Educacionais Personalizados:
+## Acessar Recursos Educacionais:
 - **Ator Principal:** Aluno
 - **Interessados e Interesses:**
   - Aluno (Agente Interessado) deseja acessar cursos e materiais educacionais que correspondam às suas necessidades de aprendizado (Interesse: obter educação e conhecimento relevante para seu crescimento pessoal ou profissional).
@@ -20,7 +20,7 @@
   - Aluno busca manualmente por cursos de interesse.
 
 
-## Educação Personalizada para Educadores:
+## Adição de Recursos Educacionais:
 - **Ator Principal:** Educador
 - **Interessados e Interesses:**
   - Educador (Agente Interessado) deseja contribuir com seu conhecimento, oferecendo cursos criados por ele mesmo para outros educadores e alunos (Interesse: compartilhar conhecimento, promover a educação e potencialmente gerar receita com a venda de cursos).
