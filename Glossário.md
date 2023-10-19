@@ -1,4 +1,3 @@
-# Glossário
 | Termo                          | Significado |
 |--------------------------------|------------|
 | EAD (Educação a Distância)     | Refere-se a métodos de ensino que ocorrem fora do ambiente de sala de aula tradicional, geralmente pela internet, por meio de cursos online, videoaulas e recursos digitais. |
