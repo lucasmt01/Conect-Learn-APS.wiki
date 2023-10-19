@@ -1,5 +1,5 @@
 # Casos de Uso Completos
-## Acessar Recursos Educacionais:
+## CDU001 - Acessar Recursos Educacionais:
 - **Ator Principal:** Aluno
 - **Interessados e Interesses:**
   - Aluno (Agente Interessado) deseja acessar cursos e materiais educacionais que correspondam às suas necessidades de aprendizado (Interesse: obter educação e conhecimento relevante para seu crescimento pessoal ou profissional).
@@ -19,7 +19,7 @@
   - Sistema não consegue sugerir cursos relevantes. Com isso o aluno realiza a busca manual por cursos de interesse.
 
 
-## Adição de Recursos Educacionais:
+## CDU002 - Adição de Recursos Educacionais:
 - **Ator Principal:** Educador
 - **Interessados e Interesses:**
   - Educador (Agente Interessado) deseja contribuir com seu conhecimento, oferecendo cursos criados por ele mesmo para outros educadores e alunos (Interesse: compartilhar conhecimento, promover a educação e potencialmente gerar receita com a venda de cursos).
@@ -41,7 +41,7 @@
   - Educador enfrenta desafios ao criar um curso. Educador busca suporte ou orientação para criar o curso de forma eficaz.
 
 
-## Fornecer Educação Corporativa Personalizada:
+## CDU003 -  Fornecer Educação Corporativa Personalizada:
 - **Ator Principal:** Administrador da Empresa
 - **Interessados e Interesses:**
   - Empresa (Agente Interessado) busca treinamento eficaz para seus funcionários, adaptado às necessidades da organização (Interesse: aprimorar as habilidades e o desempenho dos funcionários, aumentar a produtividade e atingir metas organizacionais).
@@ -62,7 +62,7 @@
   - Administrador busca cursos de treinamento específicos.
 
 
-## Ensino à Distância para Instituições Educacionais:
+## CDU004 - Ensino à Distância para Instituições Educacionais:
 - **Ator Principal:** Administrador da Instituição
 - **Interessados e Interesses:**
   - Instituição de Ensino (Agente Interessado) deseja ampliar suas ofertas de cursos, utilizando cursos já existentes na plataforma, para aumentar a variedade de conhecimentos disponíveis para seus alunos (Interesse: enriquecer o catálogo de cursos oferecidos, fornecer opções diversificadas de aprendizado).
@@ -85,7 +85,7 @@
 
 # Casos de uso Informais
 
-## Compartilhar Avaliação do Curso
+## CDU005 - Compartilhar Avaliação do Curso
 
 Cenário de Sucesso Principal: 
 - Um aluno avalia um curso na plataforma e tem a opção de compartilhar sua avaliação com outros usuários. Após a avaliação, o aluno escolhe torná-la pública para que outros possam visualizá-la.
@@ -94,7 +94,8 @@ Cenários Alternativos:
 
 - Se o aluno optar por não compartilhar a avaliação, ela permanecerá privada para uso pessoal.
 - Os outros usuários podem visualizar a avaliação compartilhada e podem deixar comentários ou reações na avaliação.
-## Chat ao Vivo com o Professor
+
+## CDU006 - Chat ao Vivo com o Professor
 
 Cenário de Sucesso Principal: 
 - Um aluno inicia uma sessão de chat ao vivo com um professor associado a um curso específico. Durante a sessão, o aluno pode fazer perguntas, obter esclarecimentos em tempo real e receber suporte relacionado ao curso.
@@ -104,7 +105,8 @@ Cenários Alternativos:
 - O professor pode não estar disponível para chat ao vivo no momento. Nesse caso, o sistema pode oferecer opções para agendar um horário de chat ou deixar uma mensagem para o professor.
 - Durante a sessão de chat, o aluno pode compartilhar arquivos ou capturas de tela para esclarecer suas dúvidas.
 - O aluno pode encerrar a sessão de chat a qualquer momento.
-## Gerenciar Histórico de Aprendizado
+
+## CDU007 - Gerenciar Histórico de Aprendizado
 
 Cenário de Sucesso Principal:
 - O aluno, acessa seu histórico de aprendizado na plataforma. O histórico inclui uma lista de cursos concluídos, em andamento ou abandonados, bem como detalhes de progresso e desempenho em cada curso.
@@ -115,7 +117,8 @@ Cenários Alternativos:
 - O histórico pode ser organizado por data, status do curso, ou categoria.
 - O usuário pode ocultar cursos antigos no histórico, mantendo-o limpo e organizado.
 O usuário pode exportar informações do histórico para referência ou relatórios pessoais.
-## Sugerir Categorias para Novos Cursos
+
+## CDU008 - Sugerir Categorias para Novos Cursos
 
 Cenário de Sucesso Principal: 
 - Os usuários têm a opção de sugerir categorias ou tópicos para novos cursos na plataforma. Ao fornecer uma sugestão, os usuários incluem informações sobre a categoria desejada e uma justificativa para a sugestão.
@@ -127,29 +130,29 @@ A administração considera as sugestões ao planejar futuros cursos.
 Os usuários podem acompanhar o status de suas sugestões e receber feedback se a sugestão for aceita.
 # Casos de uso Resumido
 
-## Comprar novo curso
+## CDU009 - Comprar novo curso
 * O usuário entra na plataforma Conect&Learn, acessa a barra de pesquisa para encontrar o curso desejado e o adiciona ao carrinho de compras. Em seguida, ele seleciona o método de pagamento (Pix, cartão de crédito, débito, boleto, etc.) e efetua a compra.
 
-## Criar novo curso
+## CDU010 - Criar novo curso
 * O professor entra na plataforma Conect&Learn, acessa a seção de upload de cursos e inicia o processo de criação de um novo curso, fornecendo conteúdo e detalhes. Após a submissão, a plataforma avalia o conteúdo e decide se o curso será publicado.
 
-## Criar nova turma
+## CDU011 - Criar nova turma
 * O administrador ou professor inicia o processo de criação de uma nova turma na plataforma, fornecendo informações essenciais, como nome da turma, datas, local, e outros detalhes relevantes. Após a confirmação, a turma é criada na plataforma.
 
-## Matricular-se em uma turma
+## CDU012 - Matricular-se em uma turma
 * O aluno acessa a plataforma e procura uma turma disponível. Em seguida, ele seleciona a turma desejada e se matricula nela, fornecendo as informações necessárias, como nome, informações de contato, e qualquer outro detalhe solicitado. Após a confirmação, o aluno está matriculado na turma.
 
-## Acessar material de estudo
+## CDU013 - Acessar material de estudo
 * O usuário (geralmente um aluno) entra na plataforma e seleciona o material de estudo desejado, como notas de aula, documentos, vídeos ou outros recursos. Após a seleção, o usuário pode visualizar ou baixar o material para fins de estudo e referência.
 
-## Enviar tarefa
+## CDU014 - Enviar tarefa
 * O usuário, tipicamente um estudante, acessa a plataforma e envia uma tarefa específica para a disciplina ou curso. Isso envolve anexar o arquivo da tarefa, fornecer detalhes adicionais, como a data de entrega, e confirmar o envio. A tarefa é então submetida para avaliação ou revisão.
 
-## Criar avaliação
+## CDU015 - Criar avaliação
 * O professor ou administrador inicia o processo de criação de uma avaliação na plataforma, fornecendo informações como nome da avaliação, perguntas e critérios de avaliação. Após a confirmação, a avaliação é criada e pode ser atribuída aos alunos.
 
-## Criar fóruns 
+## CDU016 - Criar fóruns 
 * O administrador ou instrutor inicia o processo de criação de um fórum na plataforma, fornecendo detalhes como título, descrição e configurações de participação. Após a confirmação, o fórum é criado e os usuários podem iniciar discussões.
 
-## Certificados
+## CDU017 - Certificados
 * A plataforma gera certificados para os alunos ou participantes que atenderam aos requisitos de um curso ou atividade. Os certificados incluem informações como o nome do aluno, data de conclusão e detalhes relevantes. Os certificados podem ser baixados ou impressos pelos destinatários.
