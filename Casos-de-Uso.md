@@ -18,7 +18,7 @@
   - Aluno busca manualmente por cursos de interesse.
 
 
-# Educação Personalizada para Educadores:
+## Educação Personalizada para Educadores:
 - **Ator Principal:** Educador
 - **Interessados:**
   - Educador deseja contribuir com seu conhecimento, oferecendo cursos criados por ele mesmo para outros educadores e alunos.
@@ -39,7 +39,7 @@
   - Educador busca suporte ou orientação para criar o curso de forma eficaz.
 
 
-# Fornecer Educação Corporativa Personalizada:
+## Fornecer Educação Corporativa Personalizada:
 - **Ator Principal:** Administrador da Empresa
 - **Interessados:**
   - Empresa busca treinamento eficaz para seus funcionários, adaptado às necessidades da organização.
@@ -58,7 +58,7 @@
   - Administrador busca cursos de treinamento específicos.
 
 
-# Ensino à Distância para Instituições Educacionais:
+## Ensino à Distância para Instituições Educacionais:
 - **Ator Principal:** Administrador da Instituição
 - **Interessados:**
   - Instituição deseja ampliar suas ofertas de cursos, utilizando cursos já existente na plataforma aumentando assim a variedade dos conhecimentos de seus alunos.
@@ -76,6 +76,24 @@
 - **Fluxo Alternativo:**
   - Administrador não encontra cursos preexistentes relevantes para os programas de ensino da instituição.
   - Administrador busca suporte para identificar cursos adequados.
+
+# Casos de uso Informais
+
+## Compartilhar Avaliação do Curso
+
+Os alunos podem compartilhar avaliações e opiniões detalhadas sobre os cursos que concluíram. Ao fazer isso, eles ajudam a criar uma comunidade de aprendizado rica, fornecendo informações valiosas sobre a qualidade e a eficácia dos cursos. Os comentários podem incluir detalhes sobre a estrutura do curso, a qualidade do conteúdo, o desempenho dos instrutores e outros fatores relevantes.
+
+## Chat ao Vivo com o Professor
+
+Este recurso permite que os alunos participem de sessões de chat ao vivo com os professores. Na qual, os alunos podem fazer perguntas, esclarecer dúvidas e receber suporte em tempo real. Os professores têm a capacidade de agendar horários para essas sessões interativas, onde podem fornecer orientação adicional, explicar conceitos complexos e interagir diretamente com os alunos.
+
+## Gerenciar Histórico de Aprendizado
+
+Os alunos têm a capacidade de acessar e gerenciar seu histórico de aprendizado. Isso inclui informações detalhadas sobre os cursos que concluíram, os certificados que obtiveram e seu progresso geral no desenvolvimento acadêmico. Os alunos podem revisar seu histórico, verificar as datas de conclusão dos cursos e monitorar seu progresso em direção aos objetivos educacionais.
+
+## Sugerir Categorias para Novos Cursos
+
+Tanto os alunos quanto os professores podem sugerir categorias ou áreas de interesse para a criação de novos cursos. Essas sugestões são avaliadas pela equipe de desenvolvimento da plataforma, que considera as demandas dos usuários. Os cursos relevantes podem ser criados com base nessas sugestões, ajudando a plataforma a expandir sua variedade de cursos e atender às necessidades da comunidade de aprendizado.
 
 # Casos de uso Resumido
 
