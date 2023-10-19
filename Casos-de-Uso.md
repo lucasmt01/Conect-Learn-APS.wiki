@@ -48,7 +48,7 @@
   - Funcionários (Agente Interessado) desejam receber treinamento e desenvolvimento profissional que seja relevante para suas funções e os ajude a crescer em suas carreiras.
   - Plataforma de Treinamento Corporativo (Agente Interessado) deseja fornecer cursos e programas de treinamento personalizados para empresas, atendendo às necessidades de treinamento de funcionários e auxiliando na capacitação profissional.
 - **Pré-Condições:**
- - Ser um educador registrado na plataforma Conect & Learn.
+ - Ser um funcionário registrado na plataforma Conect & Learn.
 - **Garantia de sucesso:** A empresa oferece treinamento personalizado para melhorar as habilidades de sua equipe.
 - **Cenário de Sucesso Principal:**
 
