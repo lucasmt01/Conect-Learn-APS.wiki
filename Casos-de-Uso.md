@@ -85,74 +85,67 @@
 
 # Casos de uso Informais
 
-## CDU005 - Compartilhar Avaliação do Curso
+## CDUI001 - Acessar Recursos Educacionais
 
-Cenário de Sucesso Principal: 
-- Um aluno avalia um curso na plataforma e tem a opção de compartilhar sua avaliação com outros usuários. Após a avaliação, o aluno escolhe torná-la pública para que outros possam visualizá-la.
+ Cenário de Sucesso Principal:
 
-Cenários Alternativos:
+- Um usuário, geralmente um aluno, acessa a plataforma e procura recursos educacionais, como notas de aula, documentos, vídeos, entre outros, para fins de aprendizado. O usuário pode visualizar ou baixar esses recursos.
 
-- Se o aluno optar por não compartilhar a avaliação, ela permanecerá privada para uso pessoal.
-- Os outros usuários podem visualizar a avaliação compartilhada e podem deixar comentários ou reações na avaliação.
+ Cenários Alternativos:
 
-## CDU006 - Chat ao Vivo com o Professor
+- O usuário pode marcar recursos como favoritos para acesso mais fácil no futuro.
+- É possível compartilhar recursos com outros usuários, permitindo a colaboração e o compartilhamento de conhecimento.
 
-Cenário de Sucesso Principal: 
-- Um aluno inicia uma sessão de chat ao vivo com um professor associado a um curso específico. Durante a sessão, o aluno pode fazer perguntas, obter esclarecimentos em tempo real e receber suporte relacionado ao curso.
+## CDUI002 - Adição de Recursos Educacionais
 
-Cenários Alternativos:
+ Cenário de Sucesso Principal:
 
-- O professor pode não estar disponível para chat ao vivo no momento. Nesse caso, o sistema pode oferecer opções para agendar um horário de chat ou deixar uma mensagem para o professor.
-- Durante a sessão de chat, o aluno pode compartilhar arquivos ou capturas de tela para esclarecer suas dúvidas.
-- O aluno pode encerrar a sessão de chat a qualquer momento.
+- Um professor ou administrador inicia o processo de adição de recursos educacionais na plataforma. Isso envolve o upload de arquivos, preenchimento de informações sobre o recurso e a atribuição de categorias relevantes.
 
-## CDU007 - Gerenciar Histórico de Aprendizado
+ Cenários Alternativos:
 
-Cenário de Sucesso Principal:
-- O aluno, acessa seu histórico de aprendizado na plataforma. O histórico inclui uma lista de cursos concluídos, em andamento ou abandonados, bem como detalhes de progresso e desempenho em cada curso.
+- Se ocorrer uma falha durante o processo de adição de recursos, o sistema notificará o usuário para tentar novamente ou relatar o problema.
+- O usuário pode revisar e editar informações sobre os recursos após a adição.
 
-Cenários Alternativos:
+## CDUI003 - Fornecer Educação Corporativa Personalizada
 
-- O usuário pode marcar cursos como favoritos para facilitar o acesso.
-- O histórico pode ser organizado por data, status do curso, ou categoria.
-- O usuário pode ocultar cursos antigos no histórico, mantendo-o limpo e organizado.
-O usuário pode exportar informações do histórico para referência ou relatórios pessoais.
+ Cenário de Sucesso Principal:
 
-## CDU008 - Sugerir Categorias para Novos Cursos
+- Uma empresa busca educação corporativa personalizada para seus funcionários. O sistema oferece à empresa a capacidade de personalizar cursos de treinamento para atender às necessidades específicas da organização.
 
-Cenário de Sucesso Principal: 
-- Os usuários têm a opção de sugerir categorias ou tópicos para novos cursos na plataforma. Ao fornecer uma sugestão, os usuários incluem informações sobre a categoria desejada e uma justificativa para a sugestão.
+ Cenários Alternativos:
 
-Cenários Alternativos:
+- A empresa pode monitorar o progresso e o desempenho de seus funcionários nos cursos personalizados.
+- Os funcionários podem receber certificados após a conclusão bem-sucedida dos cursos.
 
-As sugestões são enviadas para análise pela administração da plataforma.
-A administração considera as sugestões ao planejar futuros cursos.
-Os usuários podem acompanhar o status de suas sugestões e receber feedback se a sugestão for aceita.
+## CDUI004 - Ensino à Distância para Instituições Educacionais
+
+ Cenário de Sucesso Principal:
+
+- Instituições educacionais desejam oferecer ensino à distância por meio da plataforma. Isso envolve a integração de cursos online e recursos na
+infraestrutura da instituição, permitindo que alunos tenham acesso a aulas remotas e materiais de estudo.
+
+ Cenários Alternativos:
+
+- A plataforma fornece suporte técnico e treinamento para instituições educacionais que desejam implementar o ensino à distância.
+- Os professores podem realizar aulas remotas ao vivo e interagir com os alunos por meio da plataforma.
+- Os alunos têm acesso a recursos de aprendizado online, como videoaulas e fóruns de discussão.
+
 # Casos de uso Resumido
 
-## CDU009 - Comprar novo curso
-* O usuário entra na plataforma Conect&Learn, acessa a barra de pesquisa para encontrar o curso desejado e o adiciona ao carrinho de compras. Em seguida, ele seleciona o método de pagamento (Pix, cartão de crédito, débito, boleto, etc.) e efetua a compra.
+## CDUR001 - Acessar Recursos Educacionais
 
-## CDU010 - Criar novo curso
-* O professor entra na plataforma Conect&Learn, acessa a seção de upload de cursos e inicia o processo de criação de um novo curso, fornecendo conteúdo e detalhes. Após a submissão, a plataforma avalia o conteúdo e decide se o curso será publicado.
+- O usuário acessa a plataforma Conect&Learn, navega pelo catálogo de recursos educacionais e seleciona os recursos desejados para visualização ou download.
 
-## CDU011 - Criar nova turma
-* O administrador ou professor inicia o processo de criação de uma nova turma na plataforma, fornecendo informações essenciais, como nome da turma, datas, local, e outros detalhes relevantes. Após a confirmação, a turma é criada na plataforma.
+## CDUR002 - Adição de Recursos Educacionais 
 
-## CDU012 - Matricular-se em uma turma
-* O aluno acessa a plataforma e procura uma turma disponível. Em seguida, ele seleciona a turma desejada e se matricula nela, fornecendo as informações necessárias, como nome, informações de contato, e qualquer outro detalhe solicitado. Após a confirmação, o aluno está matriculado na turma.
+- Um professor ou administrador inicia o processo de adição de recursos educacionais na plataforma Conect&Learn. Isso envolve o upload de arquivos, preenchimento de informações sobre o recurso e a atribuição de categorias relevantes.
 
-## CDU013 - Acessar material de estudo
-* O usuário (geralmente um aluno) entra na plataforma e seleciona o material de estudo desejado, como notas de aula, documentos, vídeos ou outros recursos. Após a seleção, o usuário pode visualizar ou baixar o material para fins de estudo e referência.
+## CDUR003 - Fornecer Educação Corporativa Personalizada
 
-## CDU014 - Enviar tarefa
-* O usuário, tipicamente um estudante, acessa a plataforma e envia uma tarefa específica para a disciplina ou curso. Isso envolve anexar o arquivo da tarefa, fornecer detalhes adicionais, como a data de entrega, e confirmar o envio. A tarefa é então submetida para avaliação ou revisão.
+- Uma empresa acessa a plataforma Conect&Learn para personalizar cursos de treinamento para seus funcionários. A empresa seleciona e personaliza cursos existentes de acordo com as necessidades específicas da organização.
 
-## CDU015 - Criar avaliação
-* O professor ou administrador inicia o processo de criação de uma avaliação na plataforma, fornecendo informações como nome da avaliação, perguntas e critérios de avaliação. Após a confirmação, a avaliação é criada e pode ser atribuída aos alunos.
+## CDUR004 - Ensino à Distância para Instituições Educacionais
 
-## CDU016 - Criar fóruns 
-* O administrador ou instrutor inicia o processo de criação de um fórum na plataforma, fornecendo detalhes como título, descrição e configurações de participação. Após a confirmação, o fórum é criado e os usuários podem iniciar discussões.
+- Instituições educacionais usam a plataforma Conect&Learn para oferecer ensino à distância. Isso envolve a integração de cursos online e recursos na infraestrutura da instituição, permitindo que alunos tenham acesso a aulas remotas e materiais de estudo.
 
-## CDU017 - Certificados
-* A plataforma gera certificados para os alunos ou participantes que atenderam aos requisitos de um curso ou atividade. Os certificados incluem informações como o nome do aluno, data de conclusão e detalhes relevantes. Os certificados podem ser baixados ou impressos pelos destinatários.
