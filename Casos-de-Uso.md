@@ -73,31 +73,31 @@
   - Administrador não encontra cursos preexistentes relevantes para os programas de ensino da instituição.
   - Administrador busca suporte para identificar cursos adequados.
 
-# Casos de uso resumido
-## Comprar cursos ao vivo
-* Selecionar curso
-* Preço é determinado
-* Selecionar forma de pagamento
-* Pagamento efetuado
-* Aluno matriculado
-* Acesso ao horário das aulas e link para a plataforma de ensino a distância
+# Casos de uso Resumido
 
-## Comprar cursos não ao vivo
-* Selecionar curso
-* Preço é determinado
-* Selecionar forma de pagamento
-* Pagamento efetuado 
-* Acesso ao conteúdo completo
+## Comprar novo curso
+* O aluno compra um novo curso disponibilizado pelo sistema
 
-## Novo curso ao vivo
-* Professor cria turma
-* Espera de matriculas
-* Data inicial das aulas
-* Data final das aulas
-* Complemento do curso com certificação
+## Criar novo curso
+* O professor cria conteúdo e manda para a plataforma, a plataforma avalia e decide se irá publicar ou não.
 
-## Novo curso não ao vivo
-* Professor cria vídeos
-* Manda vídeos para a plataforma
-* Conteúdo é aceito ou negado
-* Curso exposto ou não exposto
+## Criar nova turma
+* O professor abre vagas para novos alunos e os aceita na turma durante um certo período de tempo
+
+## Matricular-se em uma turma
+* O aluno se inscreve na turma desejada
+
+## Acessar material de estudo
+* O aluno acessa os materiais de estudo para uma disciplina específica.
+
+## Enviar tarefa
+* O aluno envia uma tarefa que o professor mandou para receber sua avaliação
+
+## Criar avaliação
+* O professor cria uma nova avaliação para uma disciplina e submete para seus alunos
+
+## Criar fóruns 
+* O professor cria fóruns para os alunos discutirem sobre a disciplina
+
+## Certificados
+* Emitir um certificado ao finalizar o curso
