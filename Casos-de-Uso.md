@@ -16,8 +16,7 @@
   - Aluno seleciona um curso de interesse.
   - Aluno acessa materiais de aprendizado, como vídeo aulas, textos e atividades práticas.
 - **Fluxo Alternativo:**
-  - Sistema não consegue sugerir cursos relevantes.
-  - Aluno busca manualmente por cursos de interesse.
+  - Sistema não consegue sugerir cursos relevantes. Com isso o aluno realiza a busca manual por cursos de interesse.
 
 
 ## Adição de Recursos Educacionais:
@@ -39,8 +38,7 @@
   - A equipe analisa o curso em relação a padrões de qualidade e relevância.
   - Se aprovado, o curso é disponibilizado na plataforma para outros educadores e alunos.
 - **Fluxo Alternativo:**
-  - Educador enfrenta desafios ao criar um curso.
-  - Educador busca suporte ou orientação para criar o curso de forma eficaz.
+  - Educador enfrenta desafios ao criar um curso. Educador busca suporte ou orientação para criar o curso de forma eficaz.
 
 
 ## Fornecer Educação Corporativa Personalizada:
