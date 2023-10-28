@@ -3,7 +3,7 @@
 |-------------|:-------------:|
 | 05/10/2023 | 1
 | 09/10/2023 | 2
-|  |
+| 02/11/2023 | 3
 
 ## Laboratório 1
 - Elaboração dos quatro primeiros casos de uso resumidos
@@ -17,3 +17,4 @@
 - Reorganização do cronograma
 - Elaboração dos quatro casos de uso detalhados e dos quatro casos de uso informais
 
+## Laboratório 3
