@@ -1,1 +1,7 @@
-loading...
+| Visão | Data | Descrição | Autor|
+|-------|------|-----------|------|
+| Visão Inicial da Plataforma | 25/10 | Esta é a visão inicial da plataforma de educação online. Ela descreve as principais funcionalidades, objetivos e direção geral da aplicação. Esta visão será refinada à medida que o projeto avança. | Conect&Learn |
+| Experiência do Aluno | 27/10 | Esta visão concentra-se na experiência do aluno ao usar a plataforma. Descreve como os alunos interagirão com os cursos, como acompanharão seu progresso e como se envolverão na comunidade de aprendizado. | Conect&Learn |
+| Administração da Plataforma | 29/10 | Esta visão destaca a perspectiva da administração da plataforma. Isso inclui como os professores criarão cursos, como os administradores gerenciarão usuários e conteúdo, e como a equipe de suporte atenderá às necessidades dos usuários. | Conect&Learn |
+| Segurança e Privacidade | 31/10 | Esta visão concentra-se nas medidas de segurança e privacidade implementadas na plataforma. Descreve como os dados dos alunos são protegidos, como as contas são gerenciadas e como a plataforma está em conformidade com as regulamentações de privacidade. | Conect&Learn |
+| Desenvolvimento e Evolução Futura | 02/11 | Esta visão lança um olhar para o futuro e descreve como a plataforma evoluirá ao longo do tempo. Isso inclui planos para adicionar novas funcionalidades, melhorias na interface do usuário e expansão para novos mercados. | Conect&Learn |
