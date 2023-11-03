@@ -1,6 +1,6 @@
 # CDU001 - Acessar Recursos Educacionais:
-![Captura de tela 2023-11-03 175657](https://github.com/lucasmt01/Analise-e-Projeto-de-Sistemas/assets/105560566/a61ed54e-e807-479f-92ee-5906d1e12e57)
-![Captura de tela 2023-11-03 175708](https://github.com/lucasmt01/Analise-e-Projeto-de-Sistemas/assets/105560566/a20f6d0d-e528-4c86-b2db-c7800fea482e)
+![Captura de tela 2023-11-03 175808](https://github.com/lucasmt01/Analise-e-Projeto-de-Sistemas/assets/105560566/cea2d0f1-5dcb-46e4-b2fa-bb9e55f42386)
+![Captura de tela 2023-11-03 175817](https://github.com/lucasmt01/Analise-e-Projeto-de-Sistemas/assets/105560566/51f4b549-85ec-409f-8d3f-2a687da0a776)
 ![Captura de tela 2023-11-03 172918](https://github.com/lucasmt01/Analise-e-Projeto-de-Sistemas/assets/105560566/56c69422-7fca-46d3-993a-d1633e36dcde)
 
 # CDU002 - Adição de Recursos Educacionais:
