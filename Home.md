@@ -10,8 +10,6 @@
 
 # Equipe
 
-- Antonio Pereira Torres Neto         **498839**
-
 - Eric de Araújo Alburquerque           **517128**
 
 - Francisco Lucas Farias da Silva      **538691**
