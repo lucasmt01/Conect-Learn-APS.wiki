@@ -1,4 +1,14 @@
-* **Tabela de Versões de Segurança:**
+* **Introdução:**
+Este documento é o repositório de todos os requisitos da Conect&Learn não documentados nos casos de uso.
+
+* **Funcionalidade:**
+
+| Versão  | Data    | Descrição                                                    | Autor       |
+|---------|:-------:|--------------------------------------------------------------|-------------|
+| 1.0     | 29/10   | Registro e tratamento de erros            | Conect&Learn |
+| 1.1     | 15/11   | Criação de um cronograma de cursos               | Conect&Learn |
+
+* **Segurança:**
 
 | Versão  | Data    | Descrição                                                    | Autor       |
 |---------|:-------:|--------------------------------------------------------------|-------------|
@@ -6,30 +16,46 @@
 | 1.1     | 15/11   | Aprimoramento das políticas de privacidade.                | Conect&Learn |
 | 1.2     | 30/11   | Adição de proteção contra ameaças cibernéticas.            | Conect&Learn |
 
-* **Tabela de Versões de Desempenho:**
+* **Usabilidade:**
 
 | Versão  | Data    | Descrição                                                    | Autor       |
 |---------|:-------:|--------------------------------------------------------------|-------------|
-| 1.0     | 29/10   | Otimização do tempo de carregamento da página inicial.    | Conect&Learn |
-| 1.1     | 15/11   | Implementação de escalabilidade para lidar com aumento de tráfego. | Conect&Learn |
+| 1.0     | 29/10   | O aluno será capaz de interagir com seus educadores ou outros alunos    | Conect&Learn |
+| 1.1     | 15/11   | Publicação de um feedback do curso | Conect&Learn |
 
-* **Tabela de Versões de Usabilidade:**
-
-| Versão  | Data    | Descrição                                                    | Autor       |
-|---------|:-------:|--------------------------------------------------------------|-------------|
-| 1.0     | 29/10   | Acessibilidade aprimorada para melhorar a experiência do usuário. | Conect&Learn |
-| 1.1     | 15/11   | Realização de testes de usabilidade para otimização.      | Conect&Learn |
-
-* **Tabela de Versões de Localização:**
+* **Confiabilidade:**
 
 | Versão  | Data    | Descrição                                                    | Autor       |
 |---------|:-------:|--------------------------------------------------------------|-------------|
 | 1.0     | 29/10   | Suporte a múltiplos idiomas implementado.                  | Conect&Learn |
 | 1.1     | 15/11   | Personalização de conteúdo para diferentes regiões.       | Conect&Learn |
 
-* **Tabela de Versões de Conteúdo:**
+* **Manutenibilidade:**
 
 | Versão  | Data    | Descrição                                                    | Autor       |
 |---------|:-------:|--------------------------------------------------------------|-------------|
-| 1.0     | 29/10   | Políticas de conteúdo revisadas e atualizadas.             | Conect&Learn |
-| 1.1     | 15/11   | Mecanismos de revisão e aprovação de conteúdo estabelecidos. | Conect&Learn |
+| 1.0     | 29/10   | Adaptabilidade para cada aluno ou educador.             | Conect&Learn |
+| 1.1     | 15/11   | Múltiplas configurações para interface. | Conect&Learn |
+
+* **Restrições de Implementação:**
+
+| Versão  | Data    | Descrição                                                    | Autor       |
+|---------|:-------:|--------------------------------------------------------------|-------------|
+| 1.0     | 29/10   | A liderança do projeto insiste em uma solução com tecnologias Java, prevendo que isto irá melhorar a portabilidade e a manutenibilidade a longo prazo, além da facilidade de desenvolvimento.             | Conect&Learn |
+
+* **Componentes Comprados:**
+
+| Versão  | Data    | Descrição                                                    | Autor       |
+|---------|:-------:|--------------------------------------------------------------|-------------|
+| 1.0     | 29/10   | Software que nos fornece um suporte ao cliente.            | Conect&Learn |
+| 1.1     | 15/11   | Sistema de pagamento. | Conect&Learn |
+
+* **Componentes livres com código-fonte aberto:**
+
+| Versão  | Data    | Descrição                                                    | Autor       |
+|---------|:-------:|--------------------------------------------------------------|-------------|
+| 1.0     | 29/10   | Spring Framework.          | Conect&Learn |
+| 1.1     | 15/11   | MySQL. | Conect&Learn |
+
+
+
