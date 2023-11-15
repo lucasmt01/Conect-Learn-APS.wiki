@@ -1,0 +1,105 @@
+{| class="wikitable" style="float:left; margin-right:15px;"
+|-
+! LISTA DE CATEGORIAS
+! EXEMPLOS
+|-
+!Transações de negocio
+|
+Venda, Pagamento
+|-
+!Transações de linhas de item
+|
+Cursos em vídeo, ou aula ao vivo
+|-
+!Produtos ou serviços relacionados com transação ou com linha de item de transação
+|
+Credito, Pix, boletos, computador, celular, internet
+|-
+!Onde a transação é registrada
+|
+Servidores do sistema
+|-
+!Papéis de pessoas ou organizações relacionadas à transação; atores no caso de uso
+|
+Cliente, administrador de cursos, professores, sistema, empresas a procura de especialização
+|-
+!Local da transação; local do serviço
+|
+Internet
+|-
+!Eventos notáveis, cuja hora e local geralmente precisam ser lembrados 
+|
+Venda, pagamento, certificação
+|-
+!Objetos físicos
+|
+(não tem)
+|-
+!Descrição de coisas
+|
+Cursos, disciplinas, professores, sistema, forma de pagamento, certificação
+|-
+!Catálogos
+|
+Promoções, destaques de cursos, conquistas dos clientes, patrocinadores
+|-
+!Contêiner de coisas (físico ou informacional)
+|
+(não tem)
+|-
+!Coisas em um contêiner
+|
+(não tem)
+|-
+!Outros sistemas colaboradores
+|
+SistemaDeTransaçoesDePagamento,
+|-
+!Registros de finanças, trabalho, contrato, assuntos legais
+|
+Recibo de venda, RegistroDeManutenção 
+|-
+!Instrumentos financeiros
+|
+Linha de Credito, Pix, Boletos
+|-
+!Horários, manuais, documentos de guia de realização do trabalho
+|
+HorárioDeServiço
+|}
+
+----------
+
+{| class="wikitable" style="float:left; margin-right:15px;"
+|-
+! CLASSES DE DOMINIO CANDIDATAS
+! ATRIBUTOS
+|-
+!Aluno
+|
+Nome, E-mail, Senha, Cursos Matriculados, Progresso, Histórico de Avaliações.
+|-
+!Professor
+|
+Nome, E-mail, Senha, Disciplinas Lecionadas, Avaliações Realizadas.
+|-
+!Curso
+|
+Nome, Descrição, Duração, Preço, Material Didático, Pré-requisitos.
+|-
+!Disciplina
+|
+Nome, Descrição, Carga Horária, Conteúdo Programático, Pré-requisitos.
+|-
+!Conteúdo
+|
+Tipo (Vídeo, Documento, Exercício, Avaliação), Título, Descrição, Link/Arquivo.
+|-
+!Pagamento
+|
+Método de Pagamento, Status da Assinatura, Histórico de Transações.
+|-
+!Administrador
+|
+Nome, Senha, Cursos em supervisão, Cursos Adicionados ...
+|}
