@@ -75,14 +75,11 @@ HorárioDeServiço
 ! CLASSES DE DOMINIO CANDIDATAS
 ! ATRIBUTOS
 |-
-!Aluno
+!Usuário
 |
-Nome, E-mail, Senha, Cursos Matriculados, Progresso, Histórico de Avaliações.
+Nome, E-mail, Senha, Tipo(aluno, professor, administrador)
 |-
-!Professor
-|
-Nome, E-mail, Senha, Disciplinas Lecionadas, Avaliações Realizadas.
-|-
+
 !Curso
 |
 Nome, Descrição, Duração, Preço, Material Didático, Pré-requisitos.
@@ -97,9 +94,6 @@ Tipo (Vídeo, Documento, Exercício, Avaliação), Título, Descrição, Link/Ar
 |-
 !Pagamento
 |
-Método de Pagamento, Status da Assinatura, Histórico de Transações.
+id_pagamento, data_pagamento, Método de Pagamento, Status da Assinatura, Histórico de Transações.
 |-
-!Administrador
-|
-Nome, Senha, Cursos em supervisão, Cursos Adicionados ...
 |}
